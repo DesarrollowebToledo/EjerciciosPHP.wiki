@@ -1,5 +1,5 @@
 Un host virtual, o VirtualHost, en Apache nos permite mantener múltiples nombres de host en nuestro servidor.
-Nos usar el nombre del dominio real aunque estemos trabajando en local. Así podríamos hacer usar lo siguiente:
+Nos permite usar el nombre del dominio real aunque estemos trabajando en local. Así podríamos hacer usar lo siguiente:
 
 * http://www.holatoledo.com en lugar de http://localhost/holatoledo ,
 
