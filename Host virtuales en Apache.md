@@ -51,3 +51,5 @@ El primer host es para el Servidor por defecto localhost, luego agregamos el dom
 `127.0.0.1		www.midominio.com`
 
 5.  Comprobamos que todo ha ido bien yendo a la url http://www.midominio.com/
+
+Fuente [tutorial](http://desarrollowebtutorial.com/crear-host-virtual-en-wampserver/)
