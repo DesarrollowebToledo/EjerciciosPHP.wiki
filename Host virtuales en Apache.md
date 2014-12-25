@@ -44,3 +44,11 @@ Nos usar el nombre del dominio real aunque estemos trabajando en local. Así pod
 
 `</VirtualHost>`
 
+El primer host es para el Servidor por defecto localhost, luego agregamos el dominio midominio.com, éste nombre de dominio funcionará solo de manera local.
+
+3. Ahora creamos la carpeta midominio.com en c:/wamp/www/ , para el host virtual que creamos.
+4. Y por último editamos el archivo C:\WINDOWS\system32\drivers\etc\hosts , agregando lo siguiente:
+
+`127.0.0.1		www.midominio.com`
+
+5.  Comrobamos que todo ha ido bien yendo a la url http://www.midominio.com/
