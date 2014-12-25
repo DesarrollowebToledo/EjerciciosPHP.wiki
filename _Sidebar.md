@@ -1,2 +1,0 @@
-wampserver
-php
