@@ -8,20 +8,39 @@ Nos usar el nombre del dominio real aunque estemos trabajando en local. Así pod
 * http://www.tiendabene.com en lugar de http://localhost/tiendabene
 ## Pasos
 
- 1. Editar el archivo C:\wamp\bin\apache\Apache2.2.21\conf\httpd.conf
-`#localhost`
+ 1. Editar el archivo C:\wamp\bin\apache\Apache2.4.4\conf\httpd.conf. Descomentamos la Linea Include conf/extra/httpd-vhosts.conf, quitandole el #. En este archivo configuraremos los host virtuales. Aproximadamente en la línea 499
 
-`127.0.0.1 localhost `
+`# Virtual hosts`
+`Include conf/extra/httpd-vhosts.conf`
 
-`#TIPeru COM SAC (Mi empresa de hosting) `
+2. Luego agregamos al final del archivo C:\wamp\bin\apache\Apache2.2.21\conf\extra\httpd-vhosts.conf , las siguientes lineas:
 
-`127.0.0.1 www.tiperu.com `
+`<VirtualHost *:80>`
 
-`#Mi blog `
+    `ServerAdmin webmaster@localhost`
 
-`127.0.01 willy.tiperu.com `
+    `DocumentRoot "c:/wamp/www"`
 
-`#BazarPeru (Tienda Virtual)`
+    `ServerName localhost`
 
-`127.0.0.1 www.bazarperu.com `
+    `ErrorLog "logs/localhost-error.log"`
+
+    `CustomLog "logs/localhost-access.log" common`
+
+`</VirtualHost>`
+
+ 
+`<VirtualHost *:80>`
+
+    `ServerAdmin webmaster@midominio.com`
+
+    `DocumentRoot "c:/wamp/www/midominio.com"`
+
+    `ServerName www.midominio.com`
+
+    `ErrorLog "logs/midominio.com-error.log"`
+
+    `CustomLog "logs/midominio.com-access.log" common`
+
+`</VirtualHost>`
 
