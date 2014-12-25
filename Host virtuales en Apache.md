@@ -13,7 +13,7 @@ Nos usar el nombre del dominio real aunque estemos trabajando en local. Así pod
 `# Virtual hosts`
 `Include conf/extra/httpd-vhosts.conf`
 
-2. Luego agregamos al final del archivo C:\wamp\bin\apache\Apache2.2.21\conf\extra\httpd-vhosts.conf , las siguientes lineas:
+2. Luego agregamos al final del archivo C:\wamp\bin\apache\Apache2.4.4\conf\extra\httpd-vhosts.conf , las siguientes lineas:
 
     `<VirtualHost *:80>`
 
