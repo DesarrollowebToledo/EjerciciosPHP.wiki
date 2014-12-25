@@ -15,7 +15,7 @@ Nos usar el nombre del dominio real aunque estemos trabajando en local. Así pod
 
 2. Luego agregamos al final del archivo C:\wamp\bin\apache\Apache2.2.21\conf\extra\httpd-vhosts.conf , las siguientes lineas:
 
-`<VirtualHost *:80>`
+    `<VirtualHost *:80>`
 
     `ServerAdmin webmaster@localhost`
 
@@ -27,10 +27,9 @@ Nos usar el nombre del dominio real aunque estemos trabajando en local. Así pod
 
     `CustomLog "logs/localhost-access.log" common`
 
-`</VirtualHost>`
+    `</VirtualHost>`
 
- 
-`<VirtualHost *:80>`
+    `<VirtualHost *:80>`
 
     `ServerAdmin webmaster@midominio.com`
 
@@ -42,7 +41,7 @@ Nos usar el nombre del dominio real aunque estemos trabajando en local. Así pod
 
     `CustomLog "logs/midominio.com-access.log" common`
 
-`</VirtualHost>`
+     `</VirtualHost>`
 
 El primer host es para el Servidor por defecto localhost, luego agregamos el dominio midominio.com, éste nombre de dominio funcionará solo de manera local.
 
@@ -51,4 +50,4 @@ El primer host es para el Servidor por defecto localhost, luego agregamos el dom
 
 `127.0.0.1		www.midominio.com`
 
-5.  Comrobamos que todo ha ido bien yendo a la url http://www.midominio.com/
+5.  Comprobamos que todo ha ido bien yendo a la url http://www.midominio.com/
