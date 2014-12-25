@@ -14,6 +14,7 @@ La directiva Alias se encuentra dentro del archivo de configuración httpd.conf
 5.   **Reiniciamos** los servicios del wampserver
 6.   Accedemos a la URL especificada. Ej:http://localhost/directorio/ 
 7.   Si vamos al directorio alias dentro de wamp, veremos el archivo de configuración
-> En caso de error podemos modificar el alias desde el mismo menú contextual que el alias.
+
+> En caso de error podemos modificar el alias desde el mismo menú contextual que el alias.O también ir directamente al archivo de configuración como hemos indicado en el punto 7. 
 
 ![crear alias](http://www.aulaclic.es/dreamweaver-cs4/graficos/wamp_apache_crearalias.gif)
