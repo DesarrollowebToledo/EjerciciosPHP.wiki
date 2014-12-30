@@ -1,5 +1,6 @@
 ## Para qué sirve un alias
-Los Alias de Directorios Virtuales Apache nos permiten mapear directorios URL´s que se encuentran en un directorio distinto. 
+Los Alias de Directorios Virtuales Apache nos permiten mapear directorios URL´s que se encuentran en un directorio distinto.
+[Tutorial externo](http://www.desarrolloweb.com/articulos/1152.php)
 
 Los alias permiten que el contenido que no está directamente bajo el DocumentRoot sirve como parte de la estructura del documento web.
 
