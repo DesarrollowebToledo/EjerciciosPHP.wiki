@@ -10,4 +10,4 @@ A partir de la versión de Windows XP, la línea de comandos pasó a segundo pla
 * Archivo superior: cd ../
 * Ir al root: cd /
 * crear archivo: echo TEXTO DE PRIMERA LINEA > nombre.extensión
-* crear servidor php en un directorio: php -S localhost:8000
+* **crear servidor php en un directorio: php -S localhost:8000**
