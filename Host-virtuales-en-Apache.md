@@ -21,27 +21,15 @@ Nos permite usar el nombre del dominio real aunque estemos trabajando en local. 
 
     `DocumentRoot "c:/wamp/www"`
 
-    `ServerName localhost`
+    `ServerName nuevodominio.com`
 
-    `ErrorLog "logs/localhost-error.log"`
+    `ErrorLog "logs/nuevodominio.log"`
 
-    `CustomLog "logs/localhost-access.log" common`
+    `CustomLog "logs/nuevodominio-access.log" common`
 
     `</VirtualHost>`
 
-    `<VirtualHost *:80>`
-
-    `ServerAdmin webmaster@midominio.com`
-
-    `DocumentRoot "c:/wamp/www/midominio.com"`
-
-    `ServerName www.midominio.com`
-
-    `ErrorLog "logs/midominio.com-error.log"`
-
-    `CustomLog "logs/midominio.com-access.log" common`
-
-     `</VirtualHost>`
+   
 
 El primer host es para el Servidor por defecto localhost, luego agregamos el dominio midominio.com, éste nombre de dominio funcionará solo de manera local.
 
